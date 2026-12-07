@@ -12,6 +12,8 @@ A **toolkit for migrating library data between Spotify and Tidal**, with **extra
 
 **pMigrator** is **local-first**: a **terminal UI** plus **CLI** commands so **OAuth tokens and exports stay on your machine**, not in a third-party “migration service.”
 
+![pMigrator TUI — Spotify pull (overwrite warning before download)](screenshots/tui-spotify-pull.png)
+
 ---
 
 ## What it does
@@ -19,7 +21,12 @@ A **toolkit for migrating library data between Spotify and Tidal**, with **extra
 **Across Spotify and Tidal** you can **pull** your library (playlists, liked tracks, saved albums, followed artists) to **JSON under your workspace**, then **browse** that data in the TUI.
 
 - **Dedupe** — find duplicate tracks within and across playlists.
+
+  ![Dedupe — duplicate tracks across playlists](screenshots/tui-dedupe.png)
+
 - **Playlist → Album** — flag playlists that are really full albums; **find** those albums **in** playlists **and add them to your saved library as proper albums** (extract / extract+delete flows in the TUI).
+
+  ![Playlist → Album — album groups inside playlists](screenshots/tui-playlist-to-album.png)
 - **Images** — fetch playlist artwork.
 - **Settings** — tune paths and behaviour without editing code.
 
@@ -34,6 +41,8 @@ A **toolkit for migrating library data between Spotify and Tidal**, with **extra
 ## Why it exists
 
 Switching between Spotify and Tidal is a good moment to **dedupe and fix messy playlists** — and, if you prefer, to **keep API access and files under your control** instead of delegating to another company’s servers.
+
+![About — local-first migration toolkit](screenshots/tui-about.png)
 
 ---
 
